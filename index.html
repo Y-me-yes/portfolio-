@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AYASHI — Game developer portfolio. Unity projects, experiments, and the journey so far." />
+  <title>AYASHI | Game Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--purple" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--green" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="#" class="logo" aria-label="Home">
+      <span class="logo-mark">◈</span>
+      <span class="logo-text">AYASHI</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content reveal">
+        <p class="hero-eyebrow">Game Developer · In my journey</p>
+        <h1>
+          Building worlds<br />
+          <span class="gradient-text">in Unity, one scene at a time.</span>
+        </h1>
+        <p class="hero-lead">
+          I craft 3D games with Unity — from arcade survival to runners and exploration prototypes.
+          Every project is a step forward on the path.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn--primary">View my work</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+        <dl class="hero-stats">
+          <div>
+            <dt>Engine</dt>
+            <dd>Unity</dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>3D</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd>Available For Hire</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="hero-visual reveal reveal--delay">
+        <div class="avatar-frame">
+          <img src="assets/avatar.png" alt="AYASHI — profile avatar" width="320" height="320" />
+          <div class="avatar-ring" aria-hidden="true"></div>
+        </div>
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Currently leveling up
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-inner">
+        <header class="section-header reveal">
+          <span class="section-tag">01 — About</span>
+          <h2>Who I am</h2>
+        </header>
+        <div class="about-grid reveal">
+          <p class="about-lead">
+            I'm <strong>AYASHI</strong>, an aspiring game developer learning by building.
+            I love systems that feel good — tight controls, satisfying combos, and difficulty that
+            respects the player.
+          </p>
+          <p>
+            My toolkit centers on <strong>Unity</strong> and <strong>C#</strong>. I experiment
+            across 3D genres: physics-based arcade, rail shooters, endless runners, and
+            first-person combat. I'm not at the finish line yet — and that's the point. Every
+            prototype teaches me something new.
+          </p>
+          <ul class="about-tags">
+            <li>Unity</li>
+            <li>C#</li>
+            <li>Game feel</li>
+            <li>UI/UX</li>
+            <li>Level design</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="projects">
+      <div class="section-inner">
+        <header class="section-header reveal">
+          <span class="section-tag">02 — Projects</span>
+          <h2>What I've built</h2>
+          <p class="section-desc">Games and prototypes from my Unity workspace — each one a milestone on the journey.</p>
+        </header>
+        <div class="projects-intro reveal">
+          <span class="projects-intro__icon">▸</span>
+          <p>
+            Started the journey with <strong>Unity's Create with Code</strong> — the
+            foundational course where the first prototypes and C# fundamentals were built,
+            before moving on to the projects below.
+          </p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-card__top">
+              <span class="project-genre">Physics · Arcade</span>
+              <span class="project-engine">Unity</span>
+            </div>
+            <h3>Rocket Boost</h3>
+            <p>
+              A physics-based rocket landing game built on Unity's Rigidbody system. Thrust and
+              rotate through obstacle-filled levels with oscillating hazards, avoid crashing,
+              and reach the landing pad to progress through each stage.
+            </p>
+            <ul class="project-features">
+              <li>Rigidbody thrust &amp; rotation control</li>
+              <li>Collision-based success / crash states</li>
+              <li>Multi-level progression</li>
+            </ul>
+            <div class="project-card__footer">
+              <span class="project-status status--learning">Learning lab</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__top">
+              <span class="project-genre">Shoot 'em up · Rail</span>
+              <span class="project-engine">Unity</span>
+            </div>
+            <h3>Galaxy Strike</h3>
+            <p>
+              An on-rails space shooter with mouse-aimed lasers and banking ship movement. Weave
+              through incoming fire, destroy waves of enemies for score, avoid hazards along the
+              way, or it's instant game over and a level restart.
+            </p>
+            <ul class="project-features">
+              <li>Mouse-aimed particle weapons</li>
+              <li>Tilt &amp; bank flight movement</li>
+              <li>Hit-point enemies &amp; scoring</li>
+            </ul>
+            <div class="project-card__footer">
+              <span class="project-status status--prototype">Prototype</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__top">
+              <span class="project-genre">Arcade · 3D</span>
+              <span class="project-engine">Unity</span>
+            </div>
+            <h3>Royal Run</h3>
+            <p>
+              A lane-based endless runner with procedurally generated chunks that recycle as you
+              move. Dodge fences across three lanes, collect coins for score, and grab apples to
+              boost your speed before the countdown timer runs out.
+            </p>
+            <ul class="project-features">
+              <li>Procedural chunk-based generation</li>
+              <li>3-lane movement &amp; dodging</li>
+              <li>Coin scoring &amp; time-based survival</li>
+            </ul>
+            <div class="project-card__footer">
+              <span class="project-status status--prototype">Prototype</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__top">
+              <span class="project-genre">FPS · Shooter</span>
+              <span class="project-engine">Unity</span>
+            </div>
+            <h3>Sharp Shooter</h3>
+            <p>
+              A first-person shooter with raycast weapons, ammo and zoom mechanics, and
+              NavMesh-driven robot and turret enemies that hunt and fire at the player. Survive
+              the assault, clear every enemy, and the level is won.
+            </p>
+            <ul class="project-features">
+              <li>Raycast shooting &amp; weapon pickups</li>
+              <li>NavMesh enemy AI</li>
+              <li>Player health &amp; win/lose states</li>
+            </ul>
+            <div class="project-card__footer">
+              <span class="project-status status--prototype">Prototype</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-inner">
+        <header class="section-header reveal">
+          <span class="section-tag">03 — Skills</span>
+          <h2>My toolkit</h2>
+        </header>
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <h3>Engine &amp; Code</h3>
+            <ul>
+              <li><span>Unity</span><div class="skill-bar" style="--level: 75%"></div></li>
+              <li><span>C#</span><div class="skill-bar" style="--level: 70%"></div></li>
+              <li><span>Rigidbody &amp; physics-based movement</span><div class="skill-bar" style="--level: 65%"></div></li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Game Design</h3>
+            <ul>
+              <li><span>Game feel &amp; juice</span><div class="skill-bar" style="--level: 60%"></div></li>
+              <li><span>UI / HUD design</span><div class="skill-bar" style="--level: 65%"></div></li>
+              <li><span>Procedural level generation</span><div class="skill-bar" style="--level: 55%"></div></li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>3D Craft</h3>
+            <ul>
+              <li><span>3D movement &amp; controllers</span><div class="skill-bar" style="--level: 70%"></div></li>
+              <li><span>Raycasting &amp; weapon systems</span><div class="skill-bar" style="--level: 60%"></div></li>
+              <li><span>NavMesh enemy AI</span><div class="skill-bar" style="--level: 50%"></div></li>
+            </ul>
+          </div>
+        </div>
+        <p class="skills-note reveal">
+          Skill levels reflect where I am today — always climbing. Percentages are honest self-assessment, not résumé fluff.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="journey">
+      <div class="section-inner">
+        <header class="section-header reveal">
+          <span class="section-tag">04 — Journey</span>
+          <h2>The path so far</h2>
+        </header>
+        <ol class="timeline reveal">
+          <li>
+            <time>Origin</time>
+            <div>
+              <h3>The spark</h3>
+              <p>Started with Unity's Create with Code — learning C# and core Unity fundamentals from the ground up.</p>
+            </div>
+          </li>
+          <li>
+            <time>Earlier</time>
+            <div>
+              <h3>First real prototype</h3>
+              <p>Built Rocket Boost in Unity — Rigidbody physics, thrust and rotation control, and collision-driven game states.</p>
+            </div>
+          </li>
+          <li>
+            <time>Recent</time>
+            <div>
+              <h3>Expanding the toolkit</h3>
+              <p>Built Galaxy Strike and Royal Run in Unity — particle-based weapons, aim mechanics, and procedural level generation.</p>
+            </div>
+          </li>
+          <li>
+            <time>Now</time>
+            <div>
+              <h3>Building bigger systems</h3>
+              <p>Shipping Sharp Shooter in Unity — combining raycast combat, NavMesh AI, and full win/lose state management.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-inner contact-inner reveal">
+        <header class="section-header">
+          <span class="section-tag">05 — Contact</span>
+          <h2>Let's connect</h2>
+          <p class="section-desc">
+            Interested in collaborating, playtesting, or just talking games? Reach out — I'm always open to feedback and new ideas.
+          </p>
+        </header>
+        <div class="contact-links">
+          <a href="mailto:govenoryusuf@gmail.com" class="contact-card">
+            <span class="contact-icon">✉</span>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">govenoryusuf@gmail.com</span>
+          </a>
+          <a href="https://www.tiktok.com/@kingoftheshado" class="contact-card" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon">♪</span>
+            <span class="contact-label">TikTok</span>
+            <span class="contact-value">@kingoftheshado</span>
+          </a>
+          <a href="https://www.youtube.com/@govenoryusuf" class="contact-card" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon">▶</span>
+            <span class="contact-label">YouTube</span>
+            <span class="contact-value">@govenoryusuf</span>
+          </a>
+          <a href="https://wa.me/2348113578698" class="contact-card" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon">💬</span>
+            <span class="contact-label">WhatsApp</span>
+            <span class="contact-value">+234 811 357 8698</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> AYASHI · Built with HTML, CSS &amp; passion for games.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
